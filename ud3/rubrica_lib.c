@@ -2,6 +2,8 @@
 #include "rubrica_lib.h"
 
 void insertAmico(Amico* _slot){
+    char junk;
+    
     printf("Nome: ");
     scanf("%s", &(_slot->nome));
     junk = getchar();

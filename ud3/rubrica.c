@@ -69,7 +69,7 @@ int main(){
             printf("Arrivederci\n");
             break;
         }
-        default{
+        default:{
             printf("Numero non valido");
             break;
         }
