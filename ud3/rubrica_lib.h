@@ -19,12 +19,23 @@ void insertAmico(Amico* _slot);
  * @param int Numero effettivo di slot occupati/da visualizzare
  */
 void visualizzaRubrica(int _DIM_RUBRICA, Amico _rubrica[_DIM_RUBRICA], int _cntAmici);
+/**
+ * Funzione che ricerca un contatto nella rubrica partendo dal cognome, scorre tutta la rubrica e
+ * del contatto trovato stampa tutti i dati.
+ * @param int Dimensione totale della rubrica.
+ * @param Amico* Riferimento al vettore di strutture.
+ * @param int Numero effettivo di slot occupati/da visualizzare.
+ * @param char Riferimento alla stringa da ricercare.
+ * @return Numero di amici trovati con cognome ricerca e passato in _src.
+ */
+int trovaAmicoCognome(int _DIM_RUBRICA, Amico _rubrica[_DIM_RUBRICA], int _cntAmici, char _src[]);
 
 /**
- * Funzione che ricerca un contatto partendo dal cognome, scorre la rubrica e poi stampa tutti i dati della persona
+ * Funzione che ritorna se il giorno di oggi è il giorno del compleanno dell'amico
  * @param int Dimensione totale rubrica
- * @param Amico* riferimento al vettore di strutture
- * @param int Numero effettivo di slot occupati/da visualizzare+
- * @param char Riferimento alla stringa da ricercare
-*/
-int trovaAmicoCognome(int _DIM_RUBRICA, Amico _rubrica[_DIM_RUBRICA], int _cntAmici, char src[]);
+ * @param char Data di oggi
+ * @param Amico* riferimento alla cella da visualizzare
+ * 
+ * 
+ */
+ int dataCompleanno(int _DIM_RUBRICA, char dataOggi[5], Amico _rubrica[_DIM_RUBRICA], char _src[5]);

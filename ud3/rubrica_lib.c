@@ -28,8 +28,13 @@ void visualizzaRubrica(int _DIM_RUBRICA, Amico _rubrica[_DIM_RUBRICA], int _cntA
     printf("--- --- ----\n");
 }
 
-int trovaAmicoCognome(int _DIM_RUBRICA, Amico _rubrica[_DIM_RUBRICA], int _cntAmici, char src[]){
-    int i;
+int trovaAmicoCognome(int _DIM_RUBRICA, Amico _rubrica[_DIM_RUBRICA], int _cntAmici, char _src[]){
+    // richiede l'inclusione della <string.h> per usare strcmp()
+    int i;      //variabile per scorrere tutto il vettore di strutture (solo le celle occupate)
+    int cnt;    // contatore degli amici trovati con cognome _src
+
+    cnt = 0;
+    printf(" === Lista Amici: %s ===\n", _src);
     for(i=0; i<_cntAmici; i++){
         if(strcmp(_rubrica[i].cognome, _src) == 0){
             printf("%s %s %s %s\n", _rubrica[i].nome, _rubrica[i].cognome, _rubrica[i].dataNascita, _rubrica[i].paese);
@@ -38,4 +43,12 @@ int trovaAmicoCognome(int _DIM_RUBRICA, Amico _rubrica[_DIM_RUBRICA], int _cntAm
     }
 
     return cnt;
+}
+
+int dataCompleanno(int _DIM_RUBRICA, char dataOggi[], Amico _rubrica[_DIM_RUBRICA], char _src[]){
+    
+        if(strcmp(dataOggi, _src)==0)
+    if(cnt == 11){
+        printf("Il tuo amico compie gli anni oggi!");
+    }
 }

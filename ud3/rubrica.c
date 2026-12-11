@@ -23,7 +23,9 @@ int main(){
     int scelta;
     char junk;
     Amico rubrica[DIM_RUBRICA];
+    char srcCognome[21];
     int cntAmici;
+    char dataOggi[11];
 
     cntAmici = 0;
     do{
@@ -44,7 +46,7 @@ int main(){
                 printf("Scelta 1...\n");
                 // test se ho ancora slot liberi.
                 if(cntAmici < DIM_RUBRICA){
-                    insertAmico(&rubrica[cntAmici]);
+                    inserisciAmico(&rubrica[cntAmici]);
                     printf("Inserimento completato...\n");
                     //printf("%s %s %s %s\n", rubrica[cntAmici].nome,rubrica[cntAmici].cognome, rubrica[cntAmici].dataNascita, rubrica[cntAmici].paese);
                     cntAmici++;
@@ -61,11 +63,17 @@ int main(){
             }
             case 3:{
                 printf("Scelta 3...\n");
+                printf("Cognome da ricerca: ");
+                scanf("%s", &srcCognome);
+                junk = getchar();
+                printf("Amici trovati: %d\n", trovaAmicoCognome(DIM_RUBRICA, rubrica, cntAmici, srcCognome));
                 break;
             }
             case 4:{
                 printf("Scelta 4...\n");
-                break;
+                printf("Inserire data di oggi: ");
+                scanf("%s", &dataOggi);
+                dataCompleanno(DIM_RUBRICA, dataOggi[11], rubrica);
             }
             case 5:{
                 printf("Scelta 5...\n");
