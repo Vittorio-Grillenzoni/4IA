@@ -44,7 +44,7 @@ int main(){
                 //printf("Scelta 1...\n");
                 // test se ho ancora slot liberi.
                 if(cntItem < DIM_INVENTARIO){
-                    inserisciAmico(&inventario[cntItem]);
+                    inserisciItem(&inventario[cntItem]);
                     printf("Inserimento completato...\n");
                     //printf("%s %s %s %s\n", rubrica[cntAmici].nome,rubrica[cntAmici].cognome, rubrica[cntAmici].dataNascita, rubrica[cntAmici].paese);
                     cntItem++;
@@ -56,7 +56,7 @@ int main(){
             }
             case 2:{
                 //printf("Scelta 2...\n");
-                visualizzaRubrica(DIM_INVENTARIO, inventario, cntItem);
+                visualizzaInventario(DIM_INVENTARIO, inventario, cntItem);
                 break;
             }
             case 3:{

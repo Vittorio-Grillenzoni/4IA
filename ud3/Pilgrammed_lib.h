@@ -1,8 +1,10 @@
 typedef struct{
     char nomeItem[40];
-    char desc[120];
-    char effetto[120];
-    char debuff[120];
+    char attacco[2];
+    char difesa[2];
+    char desc[200];
+    char effetto[200];
+    char debuff[200];
 }Item;
 
 /**
